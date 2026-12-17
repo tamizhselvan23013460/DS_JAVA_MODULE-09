@@ -14,12 +14,10 @@ To simulate the functioning of a ticket counter that operates on a First-In-Firs
 ## Program:
 ```java
 /*
-Program to functioning of a ticket counter that operates on a First-In-First-Out (FIFO)
-Developed by: SANTHIYA B
-RegisterNumber: 212224230247
-
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
-
 import java.util.Scanner;
 
 class Node {
