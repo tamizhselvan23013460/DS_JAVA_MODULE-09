@@ -20,10 +20,9 @@ To design a program that checks whether a given message is a palindrome by remov
 ## Program:
 ```java
 /*
-Program to checks whether a given message is a palindrome by removing all non-alphanumeric characters.
-Developed by: SANTHIYA B
-RegisterNumber: 212224230247
-
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 
 import java.util.*;
