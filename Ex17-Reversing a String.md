@@ -15,10 +15,9 @@ To write a Java program that reverses an input string using a stack, without usi
 ## Program:
 ```java
 /*
-Program to reverses an input string using a stack
-Developed by: SANTHIYA B
-RegisterNumber: 212224230247
-
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 
 import java.util.Scanner;
