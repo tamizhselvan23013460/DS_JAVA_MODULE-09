@@ -20,10 +20,9 @@ To write a Java program that verifies whether the parentheses (brackets) in an i
 ## Program:
 ```java
 /*
-Program to verify whether the parentheses (brackets) in an input string are balanced
-Developed by: SANTHIYA B
-RegisterNumber: 212224230247
-
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 
 import java.util.Scanner;
