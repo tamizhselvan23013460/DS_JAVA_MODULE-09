@@ -17,10 +17,9 @@ To design a program that sorts a given array of integers in ascending order with
 ## Program:
 ```java
 /*
-Program tosorts a given array of integers in ascending order without using built-in sorting functions
-Developed by: SANTHIYA B
-RegisterNumber: 212224230247
-
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 
 import java.util.*;
